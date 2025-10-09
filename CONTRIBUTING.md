@@ -123,6 +123,33 @@ Invalid examples:
 
 If your commit and pr does not follow our naming convention, it will be rejected by our maintainers.
 
+### Extended Description for Pull Requests and Commits
+
+When creating a pull request or commit, you can add an extended description after the subject. This is required, and you must provide more context about your changes. Feel free to include screenshots that will only benefit for providing additional context.
+
+examples: 
+
+```
+feat: introduce document service
+This service is responsible for managing documents in the application. It provides methods to create, read, update, and delete documents. This is a foundational feature that will be used by other parts of the application.
+```
+
+```
+fix: unable to publish documents due to missing permissions
+The issue was caused by a missing permission check in the publishDocument function. This fix adds the necessary permission check to ensure that only authorized users can publish documents.
+```
+
+```
+chore: refactor data-fetching in EditView to use react-query
+This refactor improves the data-fetching logic in the EditView component by leveraging react-query. This change enhances performance and simplifies the codebase.
+```
+
+```
+doc: document service API reference
+This documentation provides an overview of the Document Service API, including available methods, parameters, and usage examples.
+```
+---
+
 ## Miscellaneous
 
 ### Repository Organization
