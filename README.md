@@ -41,6 +41,8 @@ npm run build
 Contributions are welcome!
 Join our discord or contribute to an open issue
 
+Please read the [contributing guidelines](CONTRIBUTING.md) before submitting a pull request.
+
 ## License
 
 MIT
