@@ -1,5 +1,7 @@
 # Eth.Build.Revamp
 
+[<img width="142" height="21" alt="Discord-Logo-Blurple" src="https://github.com/user-attachments/assets/7208e5de-3d7b-4f61-a8f7-bd3f2fe0bf6b" />](https://discord.gg/ZFsBBJMwc5)
+
 A modern rebuild of the Ethereum eth.build. This project aims to create an updated canvas where users can build and test Ethereum smart contract logic visually similar to MIT Scratch.
 
 ## Project Goal
