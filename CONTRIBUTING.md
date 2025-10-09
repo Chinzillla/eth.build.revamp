@@ -58,9 +58,13 @@ Go to the root of the repository and run the setup:
 
 ```bash
 cd eth.build.revamp
+git checkout develop
+git checkout -b "type/subject"
 npm install
 npm run dev
 ```
+
+Read below to understand what the type/subject should look like
 
 ## Git Conventions
 
