@@ -39,8 +39,7 @@ npm run build
 ## Contributing
 
 Contributions are welcome!
-Join our discord or contribute to an open issue:
-https://discord.gg/ZFsBBJMwc5
+Join our discord or contribute to an open issue
 
 ## License
 
