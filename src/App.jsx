@@ -25,8 +25,8 @@ export default function App() {
             <Rect
               width={120}
               height={60}
-              fill="#eee"
-              stroke="#333"
+              fill="#8b2727ff"
+              stroke="#912424ff"
               strokeWidth={2}
               cornerRadius={8}
             />
@@ -48,7 +48,7 @@ export default function App() {
             ]}
             pointerLength={10}
             pointerWidth={10}
-            stroke="#555"
+            stroke="#111111ff"
           />
         )}
       </Layer>
