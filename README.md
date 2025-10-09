@@ -1,16 +1,43 @@
-# React + Vite
+# Eth.Build.Revamp
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern rebuild of the Ethereum eth.build. This project aims to create an updated canvas where users can build and test Ethereum smart contract logic visually similar to MIT Scratch.
 
-Currently, two official plugins are available:
+## Project Goal
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Revamp eth.build with a clean, performant architecture using modern web technologies. The platform enables users to create isolated canvas workspaces with nodes to build and learn how Ethereum works, allowing cross-user message passing without shared canvas state.
 
-## React Compiler
+## Key Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Node-based visual programming interface built with React and Konva
+- Real-time pub/sub messaging system via WebSocket
+- Isolated canvas per user with local persistence
+- Cross-user node communication through channels
+- Export canvas logic to Solidity code
+- No authentication required for immediate access
 
-## Expanding the ESLint configuration
+## Architecture Idea
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Frontend**: React, Konva for canvas rendering
+- **Backend**: Node.js WebSocket server with Redis pub/sub
+- **Storage**: Browser localStorage for canvas state, Redis for message routing
+
+## Getting Started
+
+```bash
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+
+# Build for production
+npm run build
+```
+
+## Contributing
+
+Contributions are welcome! You can message me at thecouncilcapitalgroup@gmail.com
+
+## License
+
+MIT
