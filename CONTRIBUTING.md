@@ -22,6 +22,8 @@ Eth.Build.Revamp is using [GitHub issues](https://github.com/Chinzillla/eth.buil
 
 The Eth.Build.Revamp moderator/admin will review your pull request and either merge it, request changes, or close it.
 
+Once approved please delete your branch!
+
 ## Contribution Prerequisites
 
 - You have [Node.js](https://nodejs.org/en/) at version `>= v18 and <= v22`
