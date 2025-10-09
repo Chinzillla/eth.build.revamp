@@ -1,0 +1,1 @@
+Editing property for each node

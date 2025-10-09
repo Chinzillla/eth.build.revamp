@@ -1,0 +1,1 @@
+Toolbar for adding nodes and managing canvas

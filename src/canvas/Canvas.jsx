@@ -1,0 +1,1 @@
+// Here is going to be the Konva canvas container for each user
