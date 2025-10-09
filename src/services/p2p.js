@@ -1,1 +1,0 @@
-// TODO:  peer connection setup webRTC, channel management storing canvas snapshots https://helia.io/
