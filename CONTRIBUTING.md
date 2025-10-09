@@ -42,9 +42,9 @@ The Eth.Build.Revamp moderator/admin will review your pull request and either me
 
 ## Development Workflow
 
-### 1. Fork the [repository](https://github.com/eth.build.revamp)
+### 1. Fork the [repository](https://github.com/chinzillla/eth.build.revamp)
 
-[Go to the repository](https://github.com/eth.build.revamp) and fork it using your own GitHub account.
+[Go to the repository](https://github.com/chinzillla/eth.build.revamp) and fork it using your own GitHub account.
 
 ### 2. Clone your repository
 
